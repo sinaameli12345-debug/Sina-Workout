@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SINA WORKOUT</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:Tahoma,sans-serif}
+header{text-align:center;padding:25px;background:#172a43;border-bottom:3px solid #21d4a0}
+header h1{color:#21d4a0}
+main{max-width:600px;margin:auto;padding:15px}
+.card{background:#1c2b43;padding:18px;border-radius:16px;margin:15px 0}
+h2{font-size:19px;color:#21d4a0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:#263b57;padding:15px;text-align:center;border-radius:12px}
+.stat strong{display:block;font-size:27px;color:#21d4a0;margin-top:8px}
+label{display:block;margin:13px 0 7px}
+input,select{width:100%;padding:13px;border-radius:9px;border:1px solid #52647a;background:#101827;color:white;font-size:15px}
+button{border:0;border-radius:9px;padding:12px;background:#21d4a0;color:#102033;font-weight:bold;margin:5px 2px}
+.secondary{background:#40516a;color:white}
+.danger{background:#b94b55;color:white}
+.record{background:#263b57;padding:14px;margin:10px 0;border-radius:12px;line-height:2}
+.record h3{color:#21d4a0;margin:0}
+.empty{text-align:center;color:#aab8ca;padding:20px}
+</style>
+</head>
+<body>
+<header><h1>🏋️ SINA WORKOUT</h1><p>دفتر ثبت تمرین‌های شخصی من</p></header>
+<main>
+<div class="card">
+<h2>📊 آمار تمرین‌ها</h2>
+<div class="stats">
+<div class="stat">مجموع شنا<strong id="pushTotal">0</strong></div>
+<div class="stat">مجموع بارفیکس<strong id="pullTotal">0</strong></div>
+<div class="stat">جلسات ثبت‌شده<strong id="sessions">0</strong></div>
+<div class="stat">مجموع زمان (دقیقه)<strong id="minutes">0</strong></div>
+</div></div>
+<div class="card">
+<h2>➕ ثبت تمرین جدید</h2>
+<label>نوع تمرین</label>
+<select id="type"><option value="شنا">شنا سوئدی</option><option value="بارفیکس">بارفیکس</option
